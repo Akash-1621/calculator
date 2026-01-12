@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Scientific Calculator</h1>
+<p class="subtitle">Professional computing</p>
+
+<div class="calculator">
+  <input type="text" id="display" value="0" disabled>
+
+  <div class="buttons">
+    <button onclick="clearDisplay()" class="danger">AC</button>
+    <button onclick="appendOperator('÷')" class="op">÷</button>
+    <button onclick="appendOperator('×')" class="op">×</button>
+    <button onclick="appendOperator('−')" class="op">−</button>
+
+    <button onclick="applyFunc('sin')">sin</button>
+    <button onclick="applyFunc('cos')">cos</button>
+    <button onclick="applyFunc('tan')">tan</button>
+    <button onclick="appendOperator('+')" class="op">+</button>
+
+    <button onclick="applyFunc('log')">log</button>
+    <button onclick="applyFunc('ln')">ln</button>
+    <button onclick="applyFunc('sqrt')">√</button>
+    <button onclick="appendValue('π')">π</button>
+
+    <button onclick="appendValue('7')">7</button>
+    <button onclick="appendValue('8')">8</button>
+    <button onclick="appendValue('9')">9</button>
+    <button onclick="calculate()" class="equal">=</button>
+
+    <button onclick="appendValue('4')">4</button>
+    <button onclick="appendValue('5')">5</button>
+    <button onclick="appendValue('6')">6</button>
+
+    <button onclick="appendValue('1')">1</button>
+    <button onclick="appendValue('2')">2</button>
+    <button onclick="appendValue('3')">3</button>
+
+    <button onclick="appendValue('0')" class="zero">0</button>
+    <button onclick="appendValue('.')">.</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
